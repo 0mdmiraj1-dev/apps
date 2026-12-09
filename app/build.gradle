@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+android {
+    namespace 'com.samiya.gallery'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.samiya.gallery'
+        minSdk 30
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation 'net.lingala.zip4j:zip4j:2.11.5' }
