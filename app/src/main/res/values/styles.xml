@@ -1,0 +1,10 @@
+<resources>
+    <style name="Samiya" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#21141B</item>
+        <item name="android:navigationBarColor">#1D1118</item>
+        <item name="android:windowBackground">#21141B</item>
+        <item name="android:colorAccent">#FFB299</item>
+    </style>
+</resources>
